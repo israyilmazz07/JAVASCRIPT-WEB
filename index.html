@@ -1,0 +1,177 @@
+<!--Yorum satırı html5 standartlarında geliştirme-->
+<!doctype html>
+<!-- tr: Bu sayfa türkçe olucak.-->
+<html lang="tr">
+    <!--config dosyaları-->
+    <head>
+        <title>Frontend öğreniyorum</title>
+        <!-- dil karakter problemlerini çözen kısım -->
+        <meta charset="utf-8" />  
+        
+    <!-- Responsive design yani mobil uyumlu uygulamalar için-->
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!--SEO: Search Engine Optimision-->
+
+        <meta name="author" content="İsra Yılmaz" />
+        <meta name="description" content="Html5, css3, js" />
+        
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+    </head>
+
+    <body>
+
+        <!--start code-->
+        <!--p tag i paragraf anlamına geliyor.-->
+
+        <p>Html, CSS3, Js, Bootstrap5,44</p>
+
+        <!--Heading: -->
+        <h1>Başlık1</h1>
+        <h2>Heading2 Başlık2</h2>
+        <h3>Heading3</h3>
+        <h4>Heading4</h4>
+        <h5>Heading5</h5>
+        <h6>Heading6</h6>
+<!--br tag i bir alt satıra geçmesi için-->
+    <hr/>    <!--Çizgi çeker-->
+        <!--Formatting-->
+        <b>bold</b> <br/>
+        <i>italic</i> <br/>
+        <big>Big</big>  <br/>
+        <small>small</small>  <br/>
+        10 <sup>5</sup> <br/>
+        log<sub>2</sub>n <br/>
+        <pre>
+            1. satır
+                2. Satır
+        </pre>
+        <!--Satır başına bırakılan boşluk için-->
+        <code>public static void main</code> <br/>
+        <mark>Fosforlu kalem </mark> <br/>
+        <del>1000 TL</del> 999 TL  <br/>
+        <ins>altını çizer</ins>999 <br/>  <!--Altını çizer-->
+        <s>1000</s> 999 <!--del ile aynı işi yapar.-->
+
+        <hr />
+        <!--LİNK-->
+        <a href="https://www.w3schools.com/html/" target="_blank">w3schools </a>
+        
+    <hr />
+         <!-- Image -->
+         <img
+         src="./image/Web_görsel.jpg"
+         alt="logo page"
+         width="100%"
+         height="350"/>
+
+
+<hr />
+         <br /><br /><br />
+        <!-- Image + Link -->
+    <a href="https://www.google.com" target="_blank">
+       <img
+        src="./image/Web_görsel.jpg"
+        alt="logo page"
+        width="100%"
+        height="350"/>
+    </a>
+
+    <hr />
+    <!-- ul>li{item-$}*4 -->
+      <ul>
+        <li>item-1</li>
+        <li>item-2</li>
+        <li>item-3</li>
+        <li>item-4</li>
+      </ul>
+
+      <hr />
+    <ol>
+        <li>item-1</li>
+        <li>item-2</li>
+        <li>item-3</li>
+        <li>item-4</li>
+      </ol>
+
+      <hr />
+         <!-- table>thead>tr>th{ID}*3^tbody>tr>td{data-$}*3 -->
+      <table border="4">   <!--border tabloyu kutucuk haline getirir.-->
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>NAME</th>
+            <th>SURNAME</th>
+            <th>DATE</th>
+          </tr>
+          <tbody>
+            <!-- 1.satır -->
+            <tr>
+              <td>1</td>
+              <td>İsra-1</td>
+              <td>Yılmaz</td>
+              <td>2025</td>
+            </tr>
+             <!-- 2.satır -->
+            <tr>
+              <td>2</td>
+              <td>İsra-2</td>
+              <td>Yılmaz</td>
+              <td>2025</td>
+            </tr>
+             <!-- 3.satır -->
+            <tr>
+              <td>3</td>
+              <td>İsra-3</td>
+              <td>Yılmaz</td>
+              <td>2025</td>
+            </tr>
+          </tbody>
+        </thead>
+      </table>
+
+      <hr />
+      <!--form-->
+      <form action="/" method="get">
+        <label for="fname">Adınız:</label><br />
+        <input type="text" id="fname" name="fname" required placeholder="Adınızı Giriniz" /><br />
+        <label for="fsurname">Soyadınız:</label><br />
+        <input type="text" id="fsurname" name="fsurname" required placeholder="Soyadınızı Giriniz" /><br />
+        <label for="femail">Email:</label><br />
+        <input type="email" id="femail" name="femail" required placeholder="Email Giriniz" /><br />
+        <label for="fpassword">Şifre:</label><br />
+        <input type="password" id="fpassword" name="fpassword" required placeholder="Şifrenizi Giriniz" /><br /><br />
+        <!-- <input type="submit" value="Gönder" />  Alttaki gönder butonu için farklı yapı-->
+        <input type="reset" value="Temizle" />
+        <button type="submit">Gönder</button>
+        <!-- <button type="reset">Temizle</button>  Alttaki temizle butonu için farklı yapı. -->
+        </form>
+
+      <br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+        <!-- end code-->
+       
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
