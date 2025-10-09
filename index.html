@@ -156,6 +156,67 @@
         <button type="submit">Gönder</button>
         <!-- <button type="reset">Temizle</button>  Alttaki temizle butonu için farklı yapı. -->
         </form>
+<br/><br/>
+<hr/>
+
+        <table border="4">   <!--border tabloyu kutucuk haline getirir.-->
+        <thead>
+          <tr>
+            <!-- <th>ID</th> -->
+          </tr>
+          <tbody>
+            <!-- 1.satır -->
+            <form action="/">
+            <tr>
+              <td><label for="fname"> Adınız</label></td>
+              <td><input type="text" id="fname" name="fname" 
+                title="İsmin girildiği alan" onfocus="on" required placeholder="Adınız..."/></td>
+            </tr>
+
+             <tr>
+              <td><label for="fsurname"> Soyadınız</label></td>
+              <td><input type="text" id="fsurname" name="fsurname" required placeholder="Soyadınız..."/></td>
+            </tr>
+
+                <tr>
+              <td><label for="femail"> Emailiniz</label></td>
+              <td><input type="email" id="femail" name="femail" required placeholder="Emailiniz..."/></td>
+            </tr>
+
+              <tr>
+              <td><label for="fname"> Şifreniz</label></td>
+              <td><input type="password" id="fpassword" name="fpassword" required placeholder="Şifreniz..."/></td>
+            </tr>
+
+             <tr>
+              <td><label for="fname"> Cinsiyet</label></td>
+              <td><input type="radio" id="female" name="gender" />Bayan
+              <input type="radio" id="male" name="gender"/>Erkek </td>
+            </tr>
+
+             <tr>
+              <td><label for="fname"> Bildiğiniz diller</label>
+                </td>
+            <td>
+                <input type="checkbox" id="java" name="java"/>Java
+              <input type="checkbox" id="c#" name="c#"/>c#
+                 <input type="checkbox" id="js" name="js"/>JS
+              <input type="checkbox" id="python" name="python"/>Python</td>
+            </tr>
+
+               <tr>
+              <td><label for="fsubmit"> Gönder</label></td>
+              <td>
+                <button>Submit</button>
+              </td>
+            </tr>
+            </form>
+          </tbody>
+        </thead>
+      </table>
+
+
+      <hr />
 
       <br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
